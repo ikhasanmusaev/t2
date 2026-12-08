@@ -1,3 +1,0 @@
-Umidjon Abulov 
-Matematika
-Futbol
