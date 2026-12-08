@@ -1,3 +1,1 @@
-Umidjon Abulov 
-Matematika
-Futbol
+
