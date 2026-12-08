@@ -1,3 +1,0 @@
-Asadbek Shamuratov
-Jismoniy
-uxlaw
