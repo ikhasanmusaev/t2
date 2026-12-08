@@ -1,3 +1,0 @@
-bekpolat
-Informatika
-futbol
