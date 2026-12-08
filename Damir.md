@@ -1,3 +1,0 @@
-Damir Adilbayev
-Fizika
-uxlash
